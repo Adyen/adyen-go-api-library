@@ -51,7 +51,7 @@ const (
 
 const (
 	LibName    = "adyen-go-api-library"
-	LibVersion = "21.2.3"
+	LibVersion = "21.2.4"
 )
 
 // Config stores the configuration of the API client
