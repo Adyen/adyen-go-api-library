@@ -1,8 +1,8 @@
 {
   "service": "managementwebhooks",
   "project": "go",
-  "generatedAt": "2026-09-28T10:18:01Z",
-  "openapiCommitSha": "1f65c97e26bafa8f7a5d35931b26e16edeec345e",
-  "automationCommitSha": "db93bc35548c7c9d6aff97d76a513634967fd304",
-  "libraryCommitSha": "91a97e53ca75e4df4a7e3db346bd27d982e08965"
+  "generatedAt": "2026-12-18T14:48:52Z",
+  "openapiCommitSha": "08f2ebeb2ef2f459c7c2e1a5a6d61d8f11cb16ec",
+  "automationCommitSha": "9872e44709a9bc04da59f3d6e48b97f33a3fbf97",
+  "libraryCommitSha": "12a458cae6524bde564e5e868a0a695af9edef7a"
 }
