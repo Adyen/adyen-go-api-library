@@ -1,0 +1,8 @@
+{
+  "service": "legalentitymanagement",
+  "project": "go",
+  "generatedAt": "2026-12-18T12:03:13Z",
+  "openapiCommitSha": "3f0c1de6676af85ed61e4faf4e0d904ad2f32c7f",
+  "automationCommitSha": "9872e44709a9bc04da59f3d6e48b97f33a3fbf97",
+  "libraryCommitSha": "12a458cae6524bde564e5e868a0a695af9edef7a"
+}
