@@ -847,17 +847,17 @@ func NewAPIError(body []byte, errMsg string) APIError {
 		if err != nil {
 			log.Printf("\nError while parsing error body for %s: %s\n", errMsg, err.Error())
 		}
-		if val, ok := errBody["message"]; ok {
-			apiError.Message = val.(string)
+		if val, ok := errBody["message"].(string); ok {
+			apiError.Message = val
 		}
 		if val, ok := errBody["errorCode"]; ok {
 			apiError.Code = fmt.Sprintf("%v", val)
 		}
-		if val, ok := errBody["errorType"]; ok {
-			apiError.Type = val.(string)
+		if val, ok := errBody["errorType"].(string); ok {
+			apiError.Type = val
 		}
-		if val, ok := errBody["status"]; ok {
-			apiError.Status = val.(float64)
+		if val, ok := errBody["status"].(float64); ok {
+			apiError.Status = val
 		}
 	}
 	return apiError
